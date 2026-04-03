@@ -13,7 +13,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body suppressHydrationWarning>
         <Navbar />
-        <main className="relative overflow-hidden">
+        <main className="relative overflow-hidden pt-20">
           {children}
         </main>
         <Footer /> 

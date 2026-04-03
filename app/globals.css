@@ -192,17 +192,45 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeLeft {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeRight {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
 }
 
-.reveal {
-  opacity: 0;
-  animation: fadeUp 0.7s ease forwards;
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
 }
+
+/* Base hidden state */
+.reveal, .reveal-left, .reveal-right, .reveal-down, .reveal-scale {
+  opacity: 0;
+}
+
+/* Animated states */
+.reveal.animated        { animation: fadeUp    0.7s ease forwards; }
+.reveal-left.animated  { animation: fadeLeft  0.7s ease forwards; }
+.reveal-right.animated { animation: fadeRight 0.7s ease forwards; }
+.reveal-down.animated  { animation: fadeDown  0.7s ease forwards; }
+.reveal-scale.animated { animation: scaleIn   0.7s ease forwards; }
 
 .reveal-delay-1 { animation-delay: 0.1s; }
 .reveal-delay-2 { animation-delay: 0.2s; }
 .reveal-delay-3 { animation-delay: 0.3s; }
 .reveal-delay-4 { animation-delay: 0.4s; }
+.reveal-delay-5 { animation-delay: 0.5s; }
