@@ -17,8 +17,8 @@ const Hero = () => {
             height={50}
             className='absolute left-[-5px] top-[-30px] w-10 lg:w-[50px]'
              />
-             <h1 className='font-bold leading-[120%]' style={{fontSize: 'clamp(2rem, 5vw, 5.5rem)'}}>Putuk Truno <br /> Camp Area</h1>
-             <p className='regular-16 mt-6 text-gray-30 xl:max-w-[520px]'>
+             <h1 className='reveal font-bold leading-[120%]' style={{fontSize: 'clamp(2rem, 5vw, 5.5rem)'}}>Putuk Truno <br /> Camp Area</h1>
+             <p className='reveal reveal-delay-1 regular-16 mt-6 text-gray-30 xl:max-w-[520px]'>
                 We want to be on each of your journeys seeking the satisfaction of seeing 
                 the incorruptible beauty of nature. We can help you on an adventure around
                  the world in just one app

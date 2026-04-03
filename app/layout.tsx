@@ -16,7 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="relative overflow-hidden">
           {children}
         </main>
-        {/* <Footer /> */}
+        <Footer /> 
       </body>
     </html>
   )
