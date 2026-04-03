@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HiLink — Travel UI/UX App
+
+A modern, responsive travel application built with Next.js 16, React 19, and Tailwind CSS v4. Designed to help adventurers explore the world with an intuitive and beautiful interface.
+
+---
+
+## Tech Stack
+
+- **Framework** — [Next.js 16](https://nextjs.org/) (App Router, Turbopack)
+- **Language** — [TypeScript](https://www.typescriptlang.org/)
+- **Styling** — [Tailwind CSS v4](https://tailwindcss.com/)
+- **Font** — [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk) (signature only)
+- **Deployment** — [Vercel](https://vercel.com/)
+
+---
+
+## Features
+
+- Responsive design across all screen sizes
+- Sticky navbar with scroll-based transparency
+- Smooth reveal animations on page load
+- Interactive mobile menu with slide transition
+- Custom Tailwind v4 theme with brand colors
+- Camp section with horizontal scroll cards
+- Guide section with interactive map overlay
+- Features section with phone mockup
+- Get App section with download CTA
+- Full footer with links, contact, and socials
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+
+- npm / yarn / pnpm
+
+### Installation
+
+```bash
+git clone https://github.com/afanyu/travel-app.git
+cd travel-app
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+travel-app/
+├── app/
+│   ├── globals.css       # Global styles & Tailwind v4 theme
+│   ├── layout.tsx        # Root layout with Navbar & Footer
+│   └── page.tsx          # Home page
+├── components/
+│   ├── Navbar.tsx        # Sticky responsive navbar
+│   ├── Button.tsx        # Reusable button component
+│   ├── Hero.tsx          # Hero section
+│   ├── Camp.tsx          # Camp cards section
+│   ├── Guide.tsx         # Guide section
+│   ├── Features.tsx      # Features section
+│   ├── Getapp.tsx        # Get app section
+│   └── Footer.tsx        # Footer
+├── constants/
+│   └── index.ts          # App-wide constants & data
+└── public/               # Static assets
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is deployed on Vercel. To deploy your own instance:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push your code to GitHub
+2. Go to [vercel.com](https://vercel.com/) and import your repository
+3. Vercel auto-detects Next.js — click **Deploy**
+
+---
+
+## Reference
+
+Tutorial by [JavaScript Mastery](https://www.jsmastery.pro/)
+
+---
+
+## Author
+
+Built by [&lt;Afanyu /&gt;](https://afanyu.netlify.app/)
