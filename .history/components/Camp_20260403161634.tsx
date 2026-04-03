@@ -1,0 +1,65 @@
+import Image from 'next/image'
+
+interface CampProps {
+  backgroundImage: string;
+  title: string;
+  subtitle: string;
+  peopleJoined: string;
+}
+
+const CampSite = ({ backgroundImage, title, subtitle, peopleJoined }: CampProps) => {
+  return (
+    <div className={`h-full w-full min-w-[1000px] 2xl:min-w-[1100px] ${backgroundImage} bg-cover bg-no-repeat rounded-5xl`}>
+      <div className='flex h-full flex-col items-start justify-between p-6'>
+        <div className='flex items-center gap-4'>
+          <div className='rounded-full bg-green-50 p-4'>
+            <Image src='/map.svg' alt='map' width={16} height={16} />
+          </div>
+          <div className='flex flex-col'>
+            <h4 className='bold-18 text-white'>{title}</h4>
+            <p className='regular-14 text-white'>{subtitle}</p>
+          </div>
+        </div>
+
+        <div className='flex items-center gap-6'>
+          <span className='flex -space-x-4 overflow-hidden'>
+            {Array(3).fill(1).map((_, i) => (
+              <Image
+                key={i}
+                src={`/person-${i + 1}.png`}
+                alt='person'
+                width={52}
+                height={52}
+                className='inline-block rounded-full'
+              />
+            ))}
+          </span>
+          <p className='bold-16 text-white'>{peopleJoined}</p>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+const Camp = () => {
+  return (
+    <section className='2xl:max-container relative flex flex-col py-10 xl:mb-20 xl:py-20'>
+      <div className='hide-scrollbar flex h-[340px] w-full items-start justify-start gap-8 overflow-x-auto lg:h-[400px] xl:h-[640px] 2xl:max-w-[90%] px-6 lg:px-0 2xl:px-40 3xl:px-0'>
+        <CampSite
+          backgroundImage='bg-bg-img-1'
+          title='Putuk Truno Camp'
+          subtitle='Prigen, Pasuruan'
+          peopleJoined='50+ Joined'
+        />
+        <CampSite
+          backgroundImage='bg-bg-img-2'
+          title='Mountain View Camp'
+          subtitle='Somewhere in the Wild'
+          peopleJoined='50+ Joined'
+        />
+      </div>
+    </section>
+  )
+}
+
+export default Camp
